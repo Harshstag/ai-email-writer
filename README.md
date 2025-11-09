@@ -29,11 +29,17 @@ Add the files and update the paths below to show them in the README.
 
 Example Markdown to embed images:
 
-![Gmail extension](<docs/screenshots/extension (1).png>)
-![Gmail extension](<docs/screenshots/extension (2).png>)
-![Gmail extension](<docs/screenshots/extension (3).png>)
+<!-- Arrange extension screenshots in a single row -->
+<div style="display:flex;gap:12px;align-items:flex-start;flex-wrap:nowrap;">
+  <img src="docs/screenshots/extension (1).png" alt="Gmail extension 1" style="width:32%;height:auto;border:1px solid #e6e6e6;border-radius:6px;">
+  <img src="docs/screenshots/extension (2).png" alt="Gmail extension 2" style="width:32%;height:auto;border:1px solid #e6e6e6;border-radius:6px;">
+  <img src="docs/screenshots/extension (3).png" alt="Gmail extension 3" style="width:32%;height:auto;border:1px solid #e6e6e6;border-radius:6px;">
+</div>
 
-![Frontend UI](<docs/screenshots/frontend (1).png>)
+<!-- Frontend screenshot below -->
+<div style="margin-top:12px;">
+  <img src="docs/screenshots/frontend (1).png" alt="Frontend UI" style="width:48%;height:auto;border:1px solid #e6e6e6;border-radius:6px;">
+</div>
 
 ---
 
@@ -44,6 +50,19 @@ Place a short demo video in `docs/video/` (e.g. `demo.mp4`) and optionally link 
 Example embed/link:
 
 [Watch demo video](docs/video/demo.mp4)
+
+If your Markdown renderer supports HTML video embedding you can also include the demo inline. Example HTML fallback (will show controls where supported):
+
+<!-- reduced video width so screenshots and layout fit on a single row -->
+<video controls width="420">
+  <source src="docs/video/demo.mp4" type="video/mp4">
+  Your browser does not support the video tag. Download the video: <a href="docs/video/demo.mp4">demo.mp4</a>
+</video>
+
+Notes:
+
+- GitHub sometimes shows a plain link instead of playing MP4 inline in the README; if the inline player doesn't appear for you, upload the demo to YouTube (private/unlisted) or attach it to a GitHub Release and link to that URL for reliable playback.
+- If you prefer, I can add an external hosting link (YouTube) and embed that instead.
 
 ---
 
