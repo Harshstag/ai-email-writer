@@ -1,0 +1,92 @@
+/*
+  Cleaned App.css
+  - fixed formatting issues and removed nested/broken blocks
+  - navy background gradient with dark surfaces and indigo accent
+*/
+
+:root {
+  --bg-1: #041025; /* deep navy */
+  --bg-2: #071428; /* slightly lighter navy */
+  --surface: #0b1724; /* card / paper surface */
+  --surface-2: #0f2533; /* slightly lighter surface for contrast */
+  --text: #e6eef8; /* primary text (very light) */
+  --muted: #98a6b3; /* muted label/text */
+  --accent: #5562d6; /* calm indigo accent for focus/buttons */
+  --divider: rgba(255, 255, 255, 0.06);
+}
+
+html,
+body,
+#root {
+  height: 100% !important;
+  margin: 0 !important;
+  /* force background to dark gradient */
+  background-color: var(--bg-1) !important;
+  background-image: linear-gradient(
+    180deg,
+    var(--bg-1) 0%,
+    var(--bg-2) 100%
+  ) !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+  color: var(--text) !important;
+  font-family: Inter, Roboto, "Segoe UI", system-ui, -apple-system,
+    "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ensure app surfaces are dark by default */
+.MuiPaper-root,
+.paper,
+.card {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--divider);
+}
+
+/* Also make the root app container transparent so the page background shows through */
+#root,
+#root > div {
+  background: transparent !important;
+}
+
+/* Make default inputs match dark background when you add MUI inputs later */
+input,
+textarea,
+select {
+  color: var(--text);
+  background: transparent;
+}
+
+/* Inputs/outlined controls */
+.MuiOutlinedInput-root {
+  background: var(--surface-2);
+  color: var(--text);
+  border-radius: 10px;
+}
+
+.MuiInputLabel-root {
+  color: var(--muted);
+}
+
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: var(--accent) !important;
+}
+
+.MuiButton-contained {
+  background: linear-gradient(90deg, var(--accent), #4f46e5) !important;
+  color: white !important;
+}
+
+/* Utility helpers */
+.app-center {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+:focus {
+  outline: 3px solid rgba(255, 255, 255, 0.06);
+  outline-offset: 2px;
+}

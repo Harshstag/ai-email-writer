@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "AI Email Assistant",
+  "version": "1.0.0",
+  "permissions": ["activeTab", "storage"],
+  "icons": {
+    "16": "icons/mail.png",
+    "32": "icons/mail.png",
+    "48": "icons/mail.png",
+    "128": "icons/mail.png"
+  },
+  "host_permissions": ["http://localhost:9090/*", "*://mail.google.com/*"],
+  "description": "AI-Powered email writer bu HarshStag",
+  "action": {
+    "default_title": "AI Email Assistant"
+  },
+  "content_scripts": [
+    {
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "matches": ["*://mail.google.com/*"],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["icons/*"],
+      "matches": ["*://mail.google.com/*"]
+    }
+  ]
+}
