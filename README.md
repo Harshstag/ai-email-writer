@@ -29,11 +29,11 @@ Add the files and update the paths below to show them in the README.
 
 Example Markdown to embed images:
 
-![Gmail extension](docs/screenshots/extension (1).png)
-![Gmail extension](docs/screenshots/extension (2).png)
-![Gmail extension](docs/screenshots/extension (3).png)
+![Gmail extension](<docs/screenshots/extension (1).png>)
+![Gmail extension](<docs/screenshots/extension (2).png>)
+![Gmail extension](<docs/screenshots/extension (3).png>)
 
-![Frontend UI](docs/screenshots/frontend (1).png)
+![Frontend UI](<docs/screenshots/frontend (1).png>)
 
 ---
 
